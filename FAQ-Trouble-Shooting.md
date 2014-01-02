@@ -1,4 +1,4 @@
-## NFS Doesn't work.
+### NFS Doesn't work.
 
 Some people have had to change NFS to version 2 when on OS Mavericks on older versions of Vagrant. Updating to Vagrant 1.4.1+ should fix this issue.
 
