@@ -5,6 +5,7 @@
 * Fix #357 for MongoDB - Install correct package due to updates in how MongoDB distributes its deb package
 * Changed PHP-FPM run-as user/group to `vagrant` to handle permissions better when writing to files (not a good setting for production use!)
 * Added user `vagrant` to secondary group `www-data` within Apache and Nginx installs.
+* Added public key for `ppa:ondrej/php5` before adding repository and updating, resolve [public key not available errors](http://askubuntu.com/questions/20725/gpg-error-the-following-signatures-couldnt-be-verified-because-the-public-key).
 
 ## 1.0.0
 
