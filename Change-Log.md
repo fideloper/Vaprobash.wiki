@@ -1,3 +1,7 @@
+## 1.1.0
+
+* Added DigitalOcean provider within Vagrantfile
+
 ## 1.0.1
 
 * Fix #312 for Mailcatcher - Install ruby-1.9.1-dev
