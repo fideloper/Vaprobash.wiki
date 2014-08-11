@@ -2,6 +2,7 @@
 
 * Added DigitalOcean provider within Vagrantfile
 * Divided out server tz from php tz, defaults to UTC. PR [370](https://github.com/fideloper/Vaprobash/pull/370)
+* Added ZeroMQ messaging system installer. PR [366](https://github.com/fideloper/Vaprobash/pull/366)
 
 ## 1.0.1
 
