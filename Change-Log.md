@@ -5,6 +5,7 @@
 * Added ZeroMQ messaging system installer. PR [366](https://github.com/fideloper/Vaprobash/pull/366)
 * Updated Apache to use `FilesMatch` over `ProxyPassMatch`, as version 2.4.10+ can proxy to TCP/Unix sockets via `FilesMatch` with a simpler and more resilient configuration
 * Fixed PR & issue [#361](https://github.com/fideloper/Vaprobash/pull/361) where Node didn't correctly get current version after Nodejs.org homepage redesign.
+* MongoDB accessible from remote location, bound to `0.0.0.0`. PR [365](https://github.com/fideloper/Vaprobash/pull/365)
 
 ## 1.0.1
 
