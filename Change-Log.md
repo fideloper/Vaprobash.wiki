@@ -1,3 +1,9 @@
+## 1.1.1
+
+* Moved timezone setting to `base.sh` script
+* Setting locale settings to `C.UTF-8`, exporting in `.bashrc` file.
+* Added `export LANG=C.UTF=8` to php.sh script, which needs it for `ppa:ondrej/php5` and `php5-5.6` to prevent reading ASCII/Unicode characters correctly when importing the repository
+
 ## 1.1.0
 
 * Added DigitalOcean provider within Vagrantfile
