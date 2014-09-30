@@ -1,9 +1,11 @@
-## 1.1.1
+## 1.2.0
 
+* Repository now installs PHP 5.6. Currently there is **not** an option to choose PHP 5.5 instead, but PR's are welcome.
 * Moved timezone setting to `base.sh` script
 * Setting locale settings to `C.UTF-8`, exporting in `.bashrc` file.
 * Added `export LANG=C.UTF=8` to php.sh script, which needs it for `ppa:ondrej/php5` and `php5-5.6` to prevent reading ASCII/Unicode characters correctly when importing the repository
 * Optimizing PPA repository URLs for the Europeans :D - PR [#389](https://github.com/fideloper/Vaprobash/pull/389)
+* Installing `software-properties-common` in `base.sh` - PR [#379](https://github.com/fideloper/Vaprobash/pull/379)
 
 ## 1.1.0
 
