@@ -1,3 +1,7 @@
+## 1.3.0
+
+* Added Ansible, thanks to PR [#398](https://github.com/fideloper/Vaprobash/pull/398)
+
 ## 1.2.0
 
 * Repository now installs PHP 5.6. Currently there is **not** an option to choose PHP 5.5 instead, but PR's are welcome.
