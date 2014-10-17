@@ -2,6 +2,7 @@
 
 * Added Ansible, thanks to PR [#398](https://github.com/fideloper/Vaprobash/pull/398)
 * Added `build-essential` package to base.sh, for anything that may need `make`/`gcc` commands. May effect `mailcatcher`.
+* Added sturdier sudo-based solution for php config of catchmail (`echo "..." | sudo tee ...` vs `sudo echo "..." >> ... `)
 
 ## 1.2.0
 
