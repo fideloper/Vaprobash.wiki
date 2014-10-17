@@ -1,6 +1,7 @@
 ## 1.3.0
 
 * Added Ansible, thanks to PR [#398](https://github.com/fideloper/Vaprobash/pull/398)
+* Added `build-essential` package to base.sh, for anything that may need `make`/`gcc` commands. May effect `mailcatcher`.
 
 ## 1.2.0
 
