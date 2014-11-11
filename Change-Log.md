@@ -4,6 +4,8 @@
 * Added `build-essential` package to base.sh, for anything that may need `make`/`gcc` commands. May effect `mailcatcher`.
 * Added sturdier sudo-based solution for php config of catchmail (`echo "..." | sudo tee ...` vs `sudo echo "..." >> ... `)
 * Fixed Mailcatcher starting on boot via PR [402](https://github.com/fideloper/Vaprobash/pull/402)
+* Fixed CouchDB conflict with xDebug via PR [#410](https://github.com/fideloper/Vaprobash/pull/410)
+* Added **Docker**! PR [#412](https://github.com/fideloper/Vaprobash/pull/412)
 
 ## 1.2.0
 
