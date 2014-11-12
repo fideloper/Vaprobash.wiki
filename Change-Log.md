@@ -7,6 +7,7 @@
 * Fixed CouchDB conflict with xDebug via PR [#410](https://github.com/fideloper/Vaprobash/pull/410)
 * Added **Docker**! PR [#412](https://github.com/fideloper/Vaprobash/pull/412)
 * Added ability to choose Sphinxsearch version via PR [#413](https://github.com/fideloper/Vaprobash/pull/413)
+* Added support for `Vagrant Hostmanager` via PR [#415](https://github.com/fideloper/Vaprobash/pull/415)
 
 ## 1.2.0
 
