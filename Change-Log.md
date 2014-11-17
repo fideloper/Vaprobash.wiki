@@ -8,7 +8,7 @@
 * Added **Docker**! PR [#412](https://github.com/fideloper/Vaprobash/pull/412)
 * Added ability to choose Sphinxsearch version via PR [#413](https://github.com/fideloper/Vaprobash/pull/413)
 * Added support for `Vagrant Hostmanager` via PR [#415](https://github.com/fideloper/Vaprobash/pull/415)
-* Fixed installing RVM, needed gpg key. PR[#416](https://github.com/fideloper/Vaprobash/pull/416)
+* Fixed installing RVM, needed gpg key. PR [#416](https://github.com/fideloper/Vaprobash/pull/416)
 
 
 ## 1.2.0
