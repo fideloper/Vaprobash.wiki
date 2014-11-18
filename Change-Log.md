@@ -9,7 +9,7 @@
 * Added ability to choose Sphinxsearch version via PR [#413](https://github.com/fideloper/Vaprobash/pull/413)
 * Added support for `Vagrant Hostmanager` via PR [#415](https://github.com/fideloper/Vaprobash/pull/415)
 * Fixed installing RVM, needed gpg key. PR [#416](https://github.com/fideloper/Vaprobash/pull/416)
-
+* Added ability to use PHP 5.5 or php 5.6 via PR [418](https://github.com/fideloper/Vaprobash/pull/418)
 
 ## 1.2.0
 
