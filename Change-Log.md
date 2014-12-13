@@ -10,6 +10,7 @@
 * Added support for `Vagrant Hostmanager` via PR [#415](https://github.com/fideloper/Vaprobash/pull/415)
 * Fixed installing RVM, needed gpg key. PR [#416](https://github.com/fideloper/Vaprobash/pull/416)
 * Added ability to use PHP 5.5 or php 5.6 via PR [418](https://github.com/fideloper/Vaprobash/pull/418)
+* Added PostgreSQL supseruser role `vagrant` for easier PostgreSQL administration. See proposal [#422](https://github.com/fideloper/Vaprobash/issues/422) and PR [#423](https://github.com/fideloper/Vaprobash/pull/423)
 
 ## 1.2.0
 
