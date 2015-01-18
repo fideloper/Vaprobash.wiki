@@ -1,3 +1,7 @@
+## 1.3.1
+
+* Updated version of ElasticSearch installed with PR [#434](https://github.com/fideloper/Vaprobash/pull/434)
+
 ## 1.3.0
 
 * Added Ansible, thanks to PR [#398](https://github.com/fideloper/Vaprobash/pull/398)
