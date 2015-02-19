@@ -3,6 +3,7 @@
 * Updated version of ElasticSearch installed with PR [#434](https://github.com/fideloper/Vaprobash/pull/434)
 * Added RabbitMQ via PR [#435](https://github.com/fideloper/Vaprobash/pull/435)
 * Added port forwarding in addition to private IP network setup via PR [#432](https://github.com/fideloper/Vaprobash/pull/432)
+* Added Android development installer via PR [#442](https://github.com/fideloper/Vaprobash/pull/442)
 
 ## 1.3.0
 
