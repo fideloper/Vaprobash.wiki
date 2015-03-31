@@ -1,4 +1,4 @@
-## 1.3.1 ( 1.4.0 ?)
+## 1.4.0
 
 * Updated version of ElasticSearch installed with PR [#434](https://github.com/fideloper/Vaprobash/pull/434) and PR [#455](https://github.com/fideloper/Vaprobash/pull/455)
 * Added RabbitMQ via PR [#435](https://github.com/fideloper/Vaprobash/pull/435)
