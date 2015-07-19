@@ -3,6 +3,7 @@
 * Added SSH agent forwarding via PR [#480](https://github.com/fideloper/Vaprobash/pull/480). This allows you to use SSH keys from your host computer from within the virtualmachine
 * Ability to select mongo version via PR [#478](https://github.com/fideloper/Vaprobash/pull/478)
 * Fixed composer install GitHub oAuth token and odd conditional statement via PR [#475](https://github.com/fideloper/Vaprobash/pull/475)
+* Added installer for Neo4J graph database via PR [#470](https://github.com/fideloper/Vaprobash/pull/470)
 
 ## 1.4.0
 
