@@ -4,6 +4,7 @@
 * Ability to select mongo version via PR [#478](https://github.com/fideloper/Vaprobash/pull/478)
 * Fixed composer install GitHub oAuth token and odd conditional statement via PR [#475](https://github.com/fideloper/Vaprobash/pull/475)
 * Added installer for Neo4J graph database via PR [#470](https://github.com/fideloper/Vaprobash/pull/470)
+* Added Go and Go Version manager via PR [#483](https://github.com/fideloper/Vaprobash/pull/483)
 
 ## 1.4.0
 
