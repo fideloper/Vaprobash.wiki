@@ -1,3 +1,6 @@
+## 1.4.2
+* Updated version of ElasticSearch via PR[#490](https://github.com/fideloper/Vaprobash/pull/490)
+
 ## 1.4.1
 * Updated version of ElasticSearch installed with PR [#476](https://github.com/fideloper/Vaprobash/pull/476)
 * Added SSH agent forwarding via PR [#480](https://github.com/fideloper/Vaprobash/pull/480). This allows you to use SSH keys from your host computer from within the virtualmachine
