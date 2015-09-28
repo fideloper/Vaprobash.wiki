@@ -2,6 +2,7 @@
 * Updated version of ElasticSearch via PR[#490](https://github.com/fideloper/Vaprobash/pull/490)
 * Improved global installation of Composer packages using `COMPOSER_HOME` env variable via PR [492](https://github.com/fideloper/Vaprobash/pull/492)
 * Updated php 5.6 config for latest from PPA via PR [#504](https://github.com/fideloper/Vaprobash/pull/504)
+* NVM no longer adding in prefix/changing PATH via install script via PR [#505](https://github.com/fideloper/Vaprobash/pull/505)
 
 ## 1.4.1
 * Updated version of ElasticSearch installed with PR [#476](https://github.com/fideloper/Vaprobash/pull/476)
