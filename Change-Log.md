@@ -4,6 +4,7 @@
 * Updated php 5.6 config for latest from PPA via PR [#504](https://github.com/fideloper/Vaprobash/pull/504)
 * NVM no longer adding in prefix/changing PATH via install script via PR [#505](https://github.com/fideloper/Vaprobash/pull/505)
 * Added Kibana installation via PR [#496](https://github.com/fideloper/Vaprobash/pull/496)
+* Fixed bind_ip bad regex for MongoDB via PR [#507](https://github.com/fideloper/Vaprobash/pull/507)
 
 ## 1.4.1
 * Updated version of ElasticSearch installed with PR [#476](https://github.com/fideloper/Vaprobash/pull/476)
