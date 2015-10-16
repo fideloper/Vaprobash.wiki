@@ -6,6 +6,7 @@
 * Added Kibana installation via PR [#496](https://github.com/fideloper/Vaprobash/pull/496)
 * Fixed bind_ip bad regex for MongoDB via PR [#507](https://github.com/fideloper/Vaprobash/pull/507)
 * Getting latest NodeJS version (again) via PR [#508](https://github.com/fideloper/Vaprobash/pull/508)
+* NFS optimizations via PR [#511](https://github.com/fideloper/Vaprobash/pull/511)
 
 ## 1.4.1
 * Updated version of ElasticSearch installed with PR [#476](https://github.com/fideloper/Vaprobash/pull/476)
