@@ -9,6 +9,7 @@
 * NFS optimizations via PR [#511](https://github.com/fideloper/Vaprobash/pull/511)
 * Fixed passing Github oAuth token to composer.sh installer via PR [#493](https://github.com/fideloper/Vaprobash/pull/493)
 * A better (hopefully) long-term solution to finding the latest stable NodeJS version via PR [#512](https://github.com/fideloper/Vaprobash/pull/512)
+* Using hostname variable for vb.name via PR [518](https://github.com/fideloper/Vaprobash/pull/518) 
 
 ## 1.4.1
 * Updated version of ElasticSearch installed with PR [#476](https://github.com/fideloper/Vaprobash/pull/476)
