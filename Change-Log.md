@@ -10,6 +10,7 @@
 * Fixed passing Github oAuth token to composer.sh installer via PR [#493](https://github.com/fideloper/Vaprobash/pull/493)
 * A better (hopefully) long-term solution to finding the latest stable NodeJS version via PR [#512](https://github.com/fideloper/Vaprobash/pull/512)
 * Using hostname variable for vb.name via PR [518](https://github.com/fideloper/Vaprobash/pull/518) 
+* Using `en_US.UTF-8` over `C.UTF-8` vua PR [526](https://github.com/fideloper/Vaprobash/pull/526)
 
 ## 1.4.1
 * Updated version of ElasticSearch installed with PR [#476](https://github.com/fideloper/Vaprobash/pull/476)
