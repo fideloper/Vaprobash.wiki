@@ -20,6 +20,7 @@
 * Added installer for Neo4J graph database via PR [#470](https://github.com/fideloper/Vaprobash/pull/470)
 * Added Go and Go Version manager via PR [#483](https://github.com/fideloper/Vaprobash/pull/483)
 * Fixed Apache error where mpm_event (the default mpm) was no longer installable via Apache PPA [#489](https://github.com/fideloper/Vaprobash/pull/489)
+* Typo updated in comments via PR [523](https://github.com/fideloper/Vaprobash/pull/523)
 
 ## 1.4.0
 
