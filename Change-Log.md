@@ -2,6 +2,7 @@
 
 * Added support for Vagrant auto-network plugin via PR [#536](https://github.com/fideloper/Vaprobash/pull/536)
 * Added cachefilesd to speed up NFS file share via PR [#532](https://github.com/fideloper/Vaprobash/pull/532)
+* Updated elasticsearch via PR [#544](https://github.com/fideloper/Vaprobash/pull/544)
 
 ## 1.4.2
 * Updated version of ElasticSearch via PR [#490](https://github.com/fideloper/Vaprobash/pull/490)
