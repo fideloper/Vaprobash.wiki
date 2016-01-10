@@ -4,6 +4,7 @@
 * Added cachefilesd to speed up NFS file share via PR [#532](https://github.com/fideloper/Vaprobash/pull/532)
 * Updated elasticsearch via PR [#544](https://github.com/fideloper/Vaprobash/pull/544)
 * CET timezone option added in comments via PR [#541](https://github.com/fideloper/Vaprobash/pull/541)
+* Simplify installation of NodeJS via PR [#546](https://github.com/fideloper/Vaprobash/pull/546)
 
 ## 1.4.2
 * Updated version of ElasticSearch via PR [#490](https://github.com/fideloper/Vaprobash/pull/490)
