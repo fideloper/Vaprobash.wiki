@@ -5,6 +5,7 @@
 * Updated elasticsearch via PR [#544](https://github.com/fideloper/Vaprobash/pull/544)
 * CET timezone option added in comments via PR [#541](https://github.com/fideloper/Vaprobash/pull/541)
 * Simplify installation of NodeJS via PR [#546](https://github.com/fideloper/Vaprobash/pull/546)
+* Corrected comment in sqlite via PR [522](https://github.com/fideloper/Vaprobash/pull/552)
 
 ## 1.4.2
 * Updated version of ElasticSearch via PR [#490](https://github.com/fideloper/Vaprobash/pull/490)
