@@ -7,6 +7,7 @@
 * Simplify installation of NodeJS via PR [#546](https://github.com/fideloper/Vaprobash/pull/546)
 * Corrected comment in sqlite via PR [522](https://github.com/fideloper/Vaprobash/pull/552)
 * User can select version of elasticsearch via PR[548](https://github.com/fideloper/Vaprobash/pull/548)
+
 ## 1.4.2
 * Updated version of ElasticSearch via PR [#490](https://github.com/fideloper/Vaprobash/pull/490)
 * Improved global installation of Composer packages using `COMPOSER_HOME` env variable via PR [492](https://github.com/fideloper/Vaprobash/pull/492)
